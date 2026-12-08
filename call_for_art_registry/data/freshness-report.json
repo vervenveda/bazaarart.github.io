@@ -1,7 +1,7 @@
 {
   "schema": "bazaar-art-registry-freshness-report-v1",
   "version": "1.0.0",
-  "generated_at": "2026-12-08T02:10:13Z",
+  "generated_at": "2026-12-08T23:36:37Z",
   "run_date": "2026-12-08",
   "policy": {
     "schema": "bazaar-art-registry-freshness-policy-v1",
