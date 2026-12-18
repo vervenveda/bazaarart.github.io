@@ -1,6 +1,6 @@
 # Call for Art Freshness Queue
 
-Generated: 2026-12-17T17:56:35Z
+Generated: 2026-12-18T17:44:34Z
 
 - Records: **3**
 - Human review queue: **3**
@@ -15,18 +15,18 @@ Generated: 2026-12-17T17:56:35Z
 ## Summer 2027 Byrdcliffe Communal Residency
 **Woodstock Byrdcliffe Guild** · expired · priority: expired
 
-- Deadline passed 24 day(s) ago.
+- Deadline passed 25 day(s) ago.
 - Official URL is missing.
 
 ## End of Year! Your Time at Dorland Mountain Arts
 **Dorland Mountain Arts** · expired · priority: expired
 
-- Deadline passed 23 day(s) ago.
+- Deadline passed 24 day(s) ago.
 - Official URL is missing.
 
 ## Call for Proposals: WVU AIR
 **West Virginia University Libraries** · expired · priority: expired
 
-- Deadline passed 17 day(s) ago.
+- Deadline passed 18 day(s) ago.
 - Official URL is missing.
 
