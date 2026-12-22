@@ -1,8 +1,8 @@
 {
   "schema": "bazaar-art-registry-freshness-report-v1",
   "version": "1.0.0",
-  "generated_at": "2026-12-21T21:07:16Z",
-  "run_date": "2026-12-21",
+  "generated_at": "2026-12-22T19:24:21Z",
+  "run_date": "2026-12-22",
   "policy": {
     "schema": "bazaar-art-registry-freshness-policy-v1",
     "version": "1.0.0",
@@ -23,7 +23,7 @@
   "counts": {
     "total": 3,
     "review_queue": 3,
-    "stale": 0,
+    "stale": 3,
     "approaching": 0,
     "urgent": 0,
     "expired": 3,
@@ -49,7 +49,8 @@
         "error": "No official URL recorded."
       },
       "reasons": [
-        "Deadline passed 28 day(s) ago.",
+        "Deadline passed 29 day(s) ago.",
+        "Verification is 31 days old; policy maximum is 30.",
         "Official URL is missing."
       ]
     },
@@ -71,7 +72,8 @@
         "error": "No official URL recorded."
       },
       "reasons": [
-        "Deadline passed 27 day(s) ago.",
+        "Deadline passed 28 day(s) ago.",
+        "Verification is 31 days old; policy maximum is 30.",
         "Official URL is missing."
       ]
     },
@@ -93,7 +95,8 @@
         "error": "No official URL recorded."
       },
       "reasons": [
-        "Deadline passed 21 day(s) ago.",
+        "Deadline passed 22 day(s) ago.",
+        "Verification is 31 days old; policy maximum is 30.",
         "Official URL is missing."
       ]
     }
